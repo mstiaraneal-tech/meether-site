@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meet H.E.R. | Health. Education. Resources.</title>
+<meta name="description" content="Meet H.E.R. is a survivor-led nonprofit equipping women with breast health education, early detection resources, and survivor-informed support.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --rosewood: #8A4052;
+    --dusty-rose: #B27B7D;
+    --petal-blush: #E9C4BF;
+    --soft-blush: #F8F0EE;
+    --white: #FFFFFF;
+    --text-dark: #5A2E38;
+    --serif: 'Playfair Display', serif;
+    --sans: 'Montserrat', sans-serif;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: var(--sans); color: var(--text-dark); background: var(--white); line-height: 1.6; overflow-x: hidden; }
+  img { max-width: 100%; display: block; }
+  a { text-decoration: none; color: inherit; }
+  .wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+  header { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(255,255,255,0.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--petal-blush); }
+  nav { display: flex; align-items: center; justify-content: space-between; padding: 16px 24px; max-width: 1140px; margin: 0 auto; }
+  .logo { font-family: var(--serif); font-size: 22px; font-weight: 700; color: var(--rosewood); letter-spacing: 0.02em; }
+  .nav-links { display: flex; gap: 32px; align-items: center; }
+  .nav-links a { font-size: 13px; color: var(--text-dark); font-weight: 500; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--rosewood); }
+  .nav-cta { background: var(--rosewood); color: white; padding: 10px 22px; border-radius: 30px; font-size: 13px; font-weight: 500; }
+  .nav-cta:hover { background: var(--text-dark); }
+  .hero { padding: 160px 0 100px; background: linear-gradient(180deg, var(--soft-blush) 0%, #fff 100%); position: relative; overflow: hidden; }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: 60px; align-items: center; }
+  .eyebrow { font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--dusty-rose); font-weight: 600; margin-bottom: 18px; display: flex; align-items: center; gap: 10px; }
+  .eyebrow::before { content: ''; width: 28px; height: 1px; background: var(--dusty-rose); }
+  h1 { font-family: var(--serif); font-size: 52px; line-height: 1.12; color: var(--rosewood); font-weight: 700; margin-bottom: 22px; }
+  h1 em { font-style: italic; color: var(--dusty-rose); }
+  .hero p.lead { font-size: 17px; color: var(--text-dark); opacity: 0.85; margin-bottom: 32px; max-width: 460px; }
+  .btn-row { display: flex; gap: 14px; flex-wrap: wrap; }
+  .btn { display: inline-block; padding: 14px 30px; border-radius: 30px; font-size: 14px; font-weight: 600; transition: all 0.25s; }
+  .btn-primary { background: var(--rosewood); color: white; }
+  .btn-primary:hover { background: var(--text-dark); transform: translateY(-2px); }
+  .btn-outline { border: 1.5px solid var(--dusty-rose); color: var(--rosewood); }
+  .btn-outline:hover { background: var(--soft-blush); }
+  .hero-img-wrap { position: relative; }
+  .hero-photo { width:100%; height:460px; border-radius:16px; background:linear-gradient(135deg,#E9C4BF,#B27B7D); box-shadow: 0 30px 60px -20px rgba(138,64,82,0.35); }
+  .hero-badge { position: absolute; bottom: -22px; left: -22px; background: white; border-radius: 14px; padding: 16px 22px; box-shadow: 0 16px 40px -10px rgba(138,64,82,0.25); display: flex; align-items: center; gap: 14px; }
+  .hero-badge .num { font-family: var(--serif); font-size: 26px; color: var(--rosewood); font-weight: 700; }
+  .hero-badge .lbl { font-size: 11px; color: var(--dusty-rose); line-height: 1.3; max-width: 90px; }
+  .impact-strip { background: var(--rosewood); padding: 38px 0; }
+  .impact-strip .wrap { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; }
+  .impact-strip .stat { border-right: 1px solid rgba(255,255,255,0.15); }
+  .impact-strip .stat:last-child { border-right: none; }
+  .impact-strip .num { font-family: var(--serif); font-size: 30px; color: white; font-weight: 700; }
+  .impact-strip .lbl { font-size: 12px; color: var(--petal-blush); margin-top: 4px; }
+  section { padding: 100px 0; }
+  .section-head { max-width: 640px; margin-bottom: 56px; }
+  .section-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+  .tag { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--dusty-rose); font-weight: 600; margin-bottom: 12px; }
+  h2 { font-family: var(--serif); font-size: 36px; color: var(--rosewood); font-weight: 700; line-height: 1.2; }
+  .section-head p { margin-top: 14px; font-size: 16px; color: var(--text-dark); opacity: 0.8; }
+  .bg-soft { background: var(--soft-blush); }
+  .need-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+  .photo-block { border-radius: 16px; height: 380px; width: 100%; background:linear-gradient(135deg,#E9C4BF,#B27B7D); }
+  .stat-list { display: flex; flex-direction: column; gap: 22px; }
+  .stat-item { display: flex; gap: 18px; align-items: flex-start; }
+  .stat-item .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--dusty-rose); margin-top: 8px; flex-shrink: 0; }
+  .stat-item p { font-size: 15px; }
+  .stat-item strong { color: var(--rosewood); }
+  .pull-quote { margin-top: 30px; padding: 20px 24px; background: white; border-left: 3px solid var(--rosewood); border-radius: 0 12px 12px 0; font-family: var(--serif); font-style: italic; color: var(--rosewood); font-size: 17px; }
+  .programs-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .program-card { background: white; border: 1px solid var(--petal-blush); border-radius: 16px; padding: 30px 24px; transition: all 0.3s; }
+  .program-card:hover { border-color: var(--rosewood); transform: translateY(-4px); box-shadow: 0 20px 40px -15px rgba(138,64,82,0.2); }
+  .program-num { font-family: var(--serif); font-size: 30px; color: var(--petal-blush); font-weight: 700; margin-bottom: 12px; }
+  .program-card h3 { font-family: var(--serif); font-size: 18px; color: var(--rosewood); margin-bottom: 10px; font-weight: 700; }
+  .program-card p { font-size: 13.5px; color: var(--text-dark); opacity: 0.78; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+  .split-photo { border-radius: 16px; width: 100%; height: 340px; background:linear-gradient(135deg,#E9C4BF,#B27B7D); }
+  .split-text .tag { margin-bottom: 14px; }
+  .split-text h2 { margin-bottom: 16px; }
+  .split-text p { font-size: 15.5px; opacity: 0.85; margin-bottom: 22px; }
+  .check-list { display: flex; flex-direction: column; gap: 10px; }
+  .check-list li { list-style: none; display: flex; gap: 10px; font-size: 14.5px; align-items: flex-start; }
+  .check-list li::before { content: '✓'; color: var(--rosewood); font-weight: 700; flex-shrink: 0; }
+  .tour-cities { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .city-pill { background: white; border: 1px solid var(--petal-blush); border-radius: 8px; padding: 8px 16px; font-size: 13px; color: var(--rosewood); font-weight: 500; }
+  .city-pill.lead { background: var(--rosewood); color: white; border-color: var(--rosewood); }
+  .tour-impact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 50px; }
+  .tour-impact-box { background: white; border-radius: 14px; padding: 24px 18px; text-align: center; border: 1px solid var(--petal-blush); }
+  .tour-impact-box .num { font-family: var(--serif); font-size: 26px; color: var(--rosewood); font-weight: 700; }
+  .tour-impact-box .lbl { font-size: 11.5px; color: var(--dusty-rose); margin-top: 4px; }
+  .founders-photo-block { border-radius: 20px; max-width: 640px; height: 420px; margin: 0 auto; background:linear-gradient(135deg,#E9C4BF,#B27B7D); }
+  .founders-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 50px; }
+  .founder-card { background: var(--soft-blush); border-radius: 16px; padding: 30px; }
+  .founder-card h3 { font-family: var(--serif); font-size: 20px; color: var(--rosewood); font-weight: 700; }
+  .founder-card .role { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--dusty-rose); font-weight: 600; margin: 4px 0 14px; }
+  .founder-card p.bio { font-size: 14px; opacity: 0.85; }
+  .founder-quote { text-align: center; max-width: 600px; margin: 50px auto 0; font-family: var(--serif); font-style: italic; color: var(--rosewood); font-size: 20px; line-height: 1.5; }
+  .cta-section { background: var(--rosewood); padding: 90px 0; text-align: center; }
+  .cta-section h2 { color: white; margin-bottom: 16px; }
+  .cta-section p { color: var(--petal-blush); font-size: 16px; max-width: 480px; margin: 0 auto 32px; }
+  .cta-section .btn-primary { background: white; color: var(--rosewood); }
+  .cta-section .btn-primary:hover { background: var(--soft-blush); }
+  .cta-section .btn-outline { border-color: rgba(255,255,255,0.5); color: white; }
+  .cta-section .btn-outline:hover { background: rgba(255,255,255,0.1); }
+  .cta-section .btn-row { justify-content: center; }
+  .cta-contact { margin-top: 28px; font-size: 13px; color: var(--petal-blush); }
+  .cta-contact a { text-decoration: underline; }
+  footer { background: var(--soft-blush); padding: 50px 0 30px; }
+  .footer-top { display: flex; justify-content: space-between; align-items: center; padding-bottom: 30px; border-bottom: 1px solid var(--petal-blush); flex-wrap: wrap; gap: 20px; }
+  .footer-logo { font-family: var(--serif); font-size: 20px; color: var(--rosewood); font-weight: 700; }
+  .footer-links { display: flex; gap: 26px; flex-wrap: wrap; }
+  .footer-links a { font-size: 13px; color: var(--text-dark); }
+  .footer-bottom { display: flex; justify-content: space-between; padding-top: 24px; font-size: 12px; color: var(--dusty-rose); flex-wrap: wrap; gap: 10px; }
+  @media (max-width: 900px) {
+    h1 { font-size: 38px; }
+    .hero .wrap { grid-template-columns: 1fr; gap: 40px; }
+    .hero-photo { height: 320px; }
+    .impact-strip .wrap { grid-template-columns: repeat(2, 1fr); gap: 28px 0; }
+    .need-grid, .split, .founders-grid { grid-template-columns: 1fr; gap: 30px; }
+    .programs-grid { grid-template-columns: repeat(2, 1fr); }
+    .tour-impact-grid { grid-template-columns: repeat(2, 1fr); }
+    .nav-links { display: none; }
+  }
+  @media (max-width: 540px) {
+    .programs-grid { grid-template-columns: 1fr; }
+    .tour-impact-grid { grid-template-columns: 1fr 1fr; }
+    section { padding: 64px 0; }
+    h2 { font-size: 28px; }
+    .hero { padding: 130px 0 70px; }
+    .hero-badge { position: static; margin-top: 16px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <nav>
+    <a href="#" class="logo">MEET H.E.R.</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#programs">Programs</a>
+      <a href="#tour">The Tour</a>
+      <a href="#founders">Founders</a>
+      <a href="#partner" class="nav-cta">Partner With Us</a>
+    </div>
+  </nav>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Health · Education · Resources</div>
+      <h1>No gaps. No guesswork.<br>Just <em>real</em> support.</h1>
+      <p class="lead">A survivor-led nonprofit equipping women with breast health education, early detection resources, and community support throughout the cancer journey.</p>
+      <div class="btn-row">
+        <a href="#partner" class="btn btn-primary">Become a Partner</a>
+        <a href="#about" class="btn btn-outline">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-img-wrap">
+      <div class="hero-photo"></div>
+      <div class="hero-badge">
+        <div class="num">500K+</div>
+        <div class="lbl">Women reached through our programs</div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="impact-strip">
+  <div class="wrap">
+    <div class="stat"><div class="num">500K+</div><div class="lbl">Women reached</div></div>
+    <div class="stat"><div class="num">300+</div><div class="lbl">Free mammograms</div></div>
+    <div class="stat"><div class="num">300+</div><div class="lbl">Free ultrasound exams</div></div>
+    <div class="stat"><div class="num">9</div><div class="lbl">Tour markets</div></div>
+  </div>
+</div>
+<section id="about" class="bg-soft">
+  <div class="wrap need-grid">
+    <div>
+      <div class="tag">The Need</div>
+      <h2>The need is urgent — and unevenly felt.</h2>
+      <p style="margin: 16px 0 30px; opacity: 0.85;">Breast cancer remains one of the most common cancers affecting women, but the burden is not shared equally.</p>
+      <div class="stat-list">
+        <div class="stat-item"><div class="dot"></div><p><strong>27,000+</strong> women under 45 were diagnosed with breast cancer in the U.S. in 2022.</p></div>
+        <div class="stat-item"><div class="dot"></div><p>Black women are <strong>38% more likely to die</strong> from breast cancer than White women, despite slightly lower incidence.</p></div>
+        <div class="stat-item"><div class="dot"></div><p>For Black and Hispanic women, breast cancer is the <strong>leading cause of cancer death</strong>.</p></div>
+      </div>
+      <div class="pull-quote">"The issue is not just awareness. It is access, timing, trust, education, and follow-through."</div>
+    </div>
+    <div class="photo-block"></div>
+  </div>
+</section>
+<section id="programs">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="tag">Core Support Areas</div>
+      <h2>What we provide</h2>
+      <p>Our model is grounded in lived experience, clear education, practical resource sharing, and community trust.</p>
+    </div>
+    <div class="programs-grid">
+      <div class="program-card">
+        <div class="program-num">01</div>
+        <h3>Early Detection Education</h3>
+        <p>Practical education that helps women understand screening, symptoms, risk conversations, and when to seek care.</p>
+      </div>
+      <div class="program-card">
+        <div class="program-num">02</div>
+        <h3>Diagnosis Support</h3>
+        <p>Plain-language resources and emotional grounding for women newly facing the unknown.</p>
+      </div>
+      <div class="program-card">
+        <div class="program-num">03</div>
+        <h3>Navigation Resources</h3>
+        <p>Connections to information, community partners, referrals, and tools that reduce guesswork.</p>
+      </div>
+      <div class="program-card">
+        <div class="program-num">04</div>
+        <h3>Survivorship Care</h3>
+        <p>Support for life after treatment, including wellness, advocacy, confidence, and continuity of care.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="bg-soft">
+  <div class="wrap split">
+    <div class="split-photo"></div>
+    <div class="split-text">
+      <div class="tag">Bringing Care to Communities</div>
+      <h2>Screenings brought directly to you</h2>
+      <p>We bring breast health education, free mammograms, and breast ultrasound exams directly to women in trusted community spaces — removing barriers like transportation, scheduling, and cost.</p>
+      <ul class="check-list">
+        <li>Free mammograms at community events</li>
+        <li>Free, radiation-free breast ultrasound exams</li>
+        <li>Clear next steps for follow-up and referral support</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section id="tour">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="tag">Pilot Opportunity</div>
+      <h2>The Meet H.E.R. Tour</h2>
+      <p>Kicking off in New Orleans during ESSENCE Fest — an eight-city tour bringing education, breast exams, survivor-informed support, and trusted resources to women across the country.</p>
+    </div>
+    <div class="tour-cities" style="justify-content: center;">
+      <span class="city-pill lead">New Orleans, LA</span>
+      <span class="city-pill">Washington, D.C.</span>
+      <span class="city-pill">Baltimore, MD</span>
+      <span class="city-pill">Martha's Vineyard, MA</span>
+      <span class="city-pill">Atlanta, GA</span>
+      <span class="city-pill">Philadelphia, PA</span>
+      <span class="city-pill">Chicago, IL</span>
+      <span class="city-pill">Houston, TX</span>
+      <span class="city-pill">Detroit, MI</span>
+    </div>
+    <div class="tour-impact-grid">
+      <div class="tour-impact-box"><div class="num">500K+</div><div class="lbl">Women reached</div></div>
+      <div class="tour-impact-box"><div class="num">300+</div><div class="lbl">Free ultrasound exams</div></div>
+      <div class="tour-impact-box"><div class="num">300+</div><div class="lbl">Free mammograms</div></div>
+      <div class="tour-impact-box"><div class="num">1,000+</div><div class="lbl">Resource kits</div></div>
+    </div>
+  </div>
+</section>
+<section id="founders" class="bg-soft">
+  <div class="wrap">
+    <div class="section-head center">
+      <div class="tag">Meet the Founders</div>
+      <h2>Survivors. Advocates. Founders.</h2>
+    </div>
+    <div class="founders-photo">
+      <div class="founders-photo-block"></div>
+    </div>
+    <div class="founders-grid">
+      <div class="founder-card">
+        <h3>Tiara Neal</h3>
+        <div class="role">Founder &amp; CEO</div>
+        <p class="bio">A young breast cancer survivor, Tiara brings lived experience, urgency, and compassion to the mission of meeting women where they are and helping them move forward with clarity, confidence, and community.</p>
+      </div>
+      <div class="founder-card">
+        <h3>Candice Coleman</h3>
+        <div class="role">Co-Founder</div>
+        <p class="bio">A breast cancer survivor and women's health advocate, Candice's experience navigating diagnosis, treatment, reconstruction, and survivorship shapes her commitment to closing the gap between awareness and action.</p>
+      </div>
+    </div>
+    <p class="founder-quote">"Our lived experience gives us insight into the gaps women face — and our mission is to close them."</p>
+  </div>
+</section>
+<section id="partner" class="cta-section">
+  <div class="wrap">
+    <h2>No woman should face cancer alone.</h2>
+    <p>Join us as a founding tour partner and help bring education, screenings, and survivor-informed support to women who need it most.</p>
+    <div class="btn-row">
+      <a href="mailto:tiara@meether.org" class="btn btn-primary">Become a Partner</a>
+      <a href="#" class="btn btn-outline">Donate Now</a>
+    </div>
+    <div class="cta-contact">Contact: Tiara Neal &nbsp;|&nbsp; <a href="mailto:tiara@meether.org">tiara@meether.org</a> &nbsp;|&nbsp; <a href="https://meether.org">meether.org</a></div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-logo">MEET H.E.R.</div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#tour">The Tour</a>
+        <a href="#founders">Founders</a>
+        <a href="#partner">Partner</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Meet H.E.R. · 501(c)(3) nonprofit</span>
+      <span>meether.org</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
